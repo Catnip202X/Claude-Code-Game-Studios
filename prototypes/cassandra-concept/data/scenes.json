@@ -1,0 +1,38 @@
+{
+  "scenes": [
+    {
+      "id": "rudys",
+      "title": "Rudy's Counter",
+      "kind": "conversation",
+      "place": "Lower Manhattan, 11:40 PM",
+      "beats": [
+        {"speaker": "Counter man", "text": "[[vane|Marcus Vane]] was in again. Third night this week, and the night shift never ends well for him."},
+        {"speaker": "Patron", "text": "He clerks at [[pier_9]], doesn't he? Signs for anything. Never so much as glances at the [[crates_vx|stenciled crates]]."},
+        {"speaker": "Counter man", "text": "[[halloran]] pays him extra not to look."},
+        {"speaker": "Patron", "text": "Want to know where the real numbers go? Ask [[alder|Ruth Alder]]. She writes down everything they don't."}
+      ]
+    },
+    {
+      "id": "morning_edition",
+      "title": "Morning Edition",
+      "kind": "newspaper",
+      "place": "Newsstand, Fulton Street",
+      "beats": [
+        {"speaker": "Headline", "text": "FREIGHT FIRE AT [[pier_9]] - Crates of Glass Tubes Lost"},
+        {"speaker": "Column 2", "text": "[[halloran|Halloran Shipping]] declines to comment on the cargo or its owner."},
+        {"speaker": "Column 5", "text": "Radio man [[tell]], seen at the wharf, called it 'a sad loss for [[wvx|WVX]] listeners.'"}
+      ]
+    },
+    {
+      "id": "wvx_evening",
+      "title": "WVX Evening Broadcast",
+      "kind": "radio",
+      "place": "Boarding house parlor, 8:55 PM",
+      "beats": [
+        {"speaker": "Announcer", "text": "This is [[wvx]], from the Hotel Marlowe studios. The [[blue_lantern|Blue Lantern Hour]] begins."},
+        {"speaker": "Announcer", "text": "Chief engineer [[tell]] reminds listeners to hold their dials steady at nine o'clock."},
+        {"speaker": "Static", "text": "(A low tone hums beneath the music. It is not in the song.)"}
+      ]
+    }
+  ]
+}

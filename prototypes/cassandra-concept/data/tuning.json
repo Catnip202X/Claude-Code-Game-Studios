@@ -1,0 +1,9 @@
+{
+  "max_power": 60.0,
+  "query_cost": 1.0,
+  "base_beat_drain": 1.0,
+  "load_per_query": 1.0,
+  "load_cap": 8.0,
+  "load_drain_factor": 0.25,
+  "load_decay": 1.0
+}

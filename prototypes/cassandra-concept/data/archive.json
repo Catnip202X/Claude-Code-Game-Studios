@@ -1,0 +1,86 @@
+{
+  "lead_id": "tower",
+  "facts": {
+    "vane_signs_blind": "Marcus Vane signs for crates without checking manifests",
+    "alder_second_ledger": "Ruth Alder keeps a private ledger for 'special freight'",
+    "vx_crates_lost": "The burned crates held oversized radio tubes marked VX-4",
+    "tell_paid_freight": "Orrin Tell personally paid for the VX-4 freight",
+    "wvx_hum": "WVX carries a hum at nine o'clock that is not in the music"
+  },
+  "entries": {
+    "vane": {
+      "title": "Marcus Vane",
+      "kind": "person",
+      "aliases": ["vane", "night clerk"],
+      "text": "Night clerk at the [[pier_9]] freight office. Drinks at Rudy's. Signs for crates after hours without reading the manifest. Employed through [[halloran]].",
+      "grants": ["vane_signs_blind"]
+    },
+    "halloran": {
+      "title": "Halloran Shipping",
+      "kind": "organization",
+      "aliases": ["halloran"],
+      "text": "Gowanus freight firm. Leases the berth at [[pier_9]]. Its bookkeeper is [[alder]].",
+      "grants": []
+    },
+    "alder": {
+      "title": "Ruth Alder",
+      "kind": "person",
+      "aliases": ["ruth", "bookkeeper"],
+      "text": "Bookkeeper at [[halloran]]. Known for exact records. Keeps a second book in her desk, her [[ledger|private ledger]].",
+      "locks": {"ledger": ["vane_signs_blind"]},
+      "lock_notes": {"ledger": "A clerk who never checks manifests would leave cargo to be recorded elsewhere."},
+      "grants": ["alder_second_ledger"]
+    },
+    "pier_9": {
+      "title": "Pier 9",
+      "kind": "place",
+      "aliases": ["pier 9", "the pier", "wharf"],
+      "text": "Freight berth leased by [[halloran]]. Night office run by [[vane]]. A fire destroyed one shed; cargo inside was [[crates_vx|stenciled crates]].",
+      "grants": []
+    },
+    "crates_vx": {
+      "title": "VX-4 Crates",
+      "kind": "object",
+      "aliases": ["crates", "vx-4", "stenciled crates"],
+      "text": "Heavy wooden crates stenciled VX-4, packed with straw and oversized glass radio tubes. Far beyond what any broadcaster of the era needs. The consignee is vague; the engineer at [[wvx]] was asked about them by reporters.",
+      "grants": ["vx_crates_lost"]
+    },
+    "ledger": {
+      "title": "Alder's Private Ledger",
+      "kind": "document",
+      "aliases": ["ledger", "second book"],
+      "text": "Entries for 'special freight' off the books. Each VX-4 shipment is paid in cash by one signatory: [[tell]]. Deliveries are routed east, past the end of the rail line.",
+      "grants": ["tell_paid_freight"]
+    },
+    "tell": {
+      "title": "Orrin Tell",
+      "kind": "person",
+      "aliases": ["orrin", "radio man", "engineer"],
+      "text": "Chief engineer of [[wvx]]. Quiet, precise, paid in cash. Present at the [[pier_9]] fire. Rumored to be building something larger than a station. See also: [[tower]].",
+      "locks": {"tower": ["tell_paid_freight", "wvx_hum"]},
+      "lock_notes": {"tower": "You need both the money trail and the hum on the air to point at one place."},
+      "grants": []
+    },
+    "wvx": {
+      "title": "Radio WVX",
+      "kind": "organization",
+      "aliases": ["wvx", "radio"],
+      "text": "Broadcasts from the Hotel Marlowe. Chief engineer is [[tell]]. Its nine o'clock program, the [[blue_lantern|Blue Lantern Hour]], carries a low hum that no instrument in the studio produces.",
+      "grants": ["wvx_hum"]
+    },
+    "blue_lantern": {
+      "title": "Blue Lantern Hour",
+      "kind": "program",
+      "aliases": ["blue lantern", "lullaby"],
+      "text": "A children's lullaby program on [[wvx]], sponsored by no one. Always starts at nine. The hum arrives on the third verse.",
+      "grants": []
+    },
+    "tower": {
+      "title": "Orient Point Tower Site",
+      "kind": "place",
+      "aliases": ["tower", "orient point", "long island"],
+      "text": "A steel mast under construction on Long Island's North Fork, filed under a shell company. Crates arrive by night. The hum on [[wvx]] matches no known carrier. Whatever it is, it is meant to be heard from very far away.",
+      "grants": []
+    }
+  }
+}
